@@ -19,7 +19,7 @@ export function SiteHeader() {
           {LINKS.map(({ href, label }) => (
             <Link
               key={href} href={href} aria-current={pathname === href ? "page" : undefined}
-              className="border-b-2 border-transparent py-1.5 text-sm text-[#cfe5de] hover:text-white focus-visible:outline-white aria-[current=page]:border-white aria-[current=page]:text-white"
+              className="border-b-2 border-transparent py-1.5 text-sm text-[#cfdaf0] hover:text-white focus-visible:outline-white aria-[current=page]:border-white aria-[current=page]:text-white"
             >
               {label}
             </Link>
