@@ -2,14 +2,14 @@
 
 @theme {
   --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
-  --color-ground: #eef1f6;
+  --color-ground: #edf2f0;
   --color-surface: #ffffff;
-  --color-ink: #14213d;
-  --color-muted: #4a5874;
-  --color-line: #cdd5e3;
-  --color-brand: #1d4289;
-  --color-brand-dark: #12294f;
-  --color-wash: #dfe7f5;
+  --color-ink: #12302b;
+  --color-muted: #4d6660;
+  --color-line: #ccd9d5;
+  --color-brand: #0a5c4a;
+  --color-brand-dark: #074336;
+  --color-wash: #dcebe6;
   --color-warn: #8a5000;
   --color-warn-wash: #fdf0d9;
   --color-danger: #a8231b;
@@ -29,7 +29,7 @@ body {
 
 @layer components {
   .field {
-    @apply w-full rounded-md border border-[#8390ab] bg-surface px-3 py-2.5 text-base text-ink placeholder:text-[#66738c];
+    @apply w-full rounded-md border border-[#8da39c] bg-surface px-3 py-2.5 text-base text-ink placeholder:text-[#6b807a];
   }
   .field[aria-invalid="true"] { @apply border-danger; }
 }
@@ -37,7 +37,7 @@ body {
 /* Marks a lead that arrived while the dashboard was open. */
 .just-arrived { animation: arrive 4s ease-out; }
 @keyframes arrive {
-  from, 40% { background-color: #c3d4f2; }
+  from, 40% { background-color: #bfe3d7; }
   to { background-color: transparent; }
 }
 @media (prefers-reduced-motion: reduce) {
