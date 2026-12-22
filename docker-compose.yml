@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: prowider
+    ports: ["5432:5432"]
+    volumes: ["prowider-data:/var/lib/postgresql/data"]
+volumes:
+  prowider-data:
